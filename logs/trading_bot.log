@@ -1,0 +1,19 @@
+2026-06-01 15:40:15 | INFO     | trading_bot.client | Placing MARKET BUY order for 0.01 BTCUSDT...
+2026-06-01 15:40:15 | DEBUG    | trading_bot.client | Sending POST request to /fapi/v1/order
+2026-06-01 15:40:16 | INFO     | trading_bot.orders | ✅ MARKET Order Success: {'orderId': 13685025098, 'symbol': 'BTCUSDT', 'status': 'NEW', 'type': 'MARKET', 'side': 'BUY', 'executedQty': '0.0000', 'avgPrice': '0.00'}
+2026-06-01 15:41:38 | INFO     | trading_bot.client | Placing LIMIT BUY order for 0.01 BTCUSDT...
+2026-06-01 15:41:38 | DEBUG    | trading_bot.client | Sending POST request to /fapi/v1/order
+2026-06-01 15:41:38 | INFO     | trading_bot.orders | ✅ LIMIT Order Success: {'orderId': 13685116043, 'symbol': 'BTCUSDT', 'status': 'NEW', 'type': 'LIMIT', 'side': 'BUY', 'executedQty': '0.0000', 'avgPrice': '0.00'}
+2026-06-01 15:41:52 | ERROR    | trading_bot.orders | ❌ MARKET Order Failed: Invalid side 'JUMP'. Must be exactly 'BUY' or 'SELL'.
+2026-06-01 15:50:14 | INFO     | trading_bot.client | Placing MARKET BUY order for 0.05 BTCUSDT...
+2026-06-01 15:50:14 | DEBUG    | trading_bot.client | Sending POST request to /fapi/v1/order
+2026-06-01 15:50:14 | INFO     | trading_bot.orders | ✅ MARKET Order Success: {'orderId': 13685758058, 'symbol': 'BTCUSDT', 'status': 'NEW', 'type': 'MARKET', 'side': 'BUY', 'executedQty': '0.0000', 'avgPrice': '0.00'}
+2026-06-01 15:50:47 | INFO     | trading_bot.client | Placing MARKET SELL order for 0.01 BTCUSDT...
+2026-06-01 15:50:47 | DEBUG    | trading_bot.client | Sending POST request to /fapi/v1/order
+2026-06-01 15:50:47 | INFO     | trading_bot.orders | ✅ MARKET Order Success: {'orderId': 13685786521, 'symbol': 'BTCUSDT', 'status': 'NEW', 'type': 'MARKET', 'side': 'SELL', 'executedQty': '0.0000', 'avgPrice': '0.00'}
+2026-06-01 15:59:11 | INFO     | trading_bot.client | Placing MARKET BUY order for 0.01 BTCUSDT...
+2026-06-01 15:59:11 | DEBUG    | trading_bot.client | Sending POST request to /fapi/v1/order
+2026-06-01 15:59:11 | INFO     | trading_bot.orders | ✅ MARKET Order Success: {'orderId': 13686424727, 'symbol': 'BTCUSDT', 'status': 'NEW', 'type': 'MARKET', 'side': 'BUY', 'executedQty': '0.0000', 'avgPrice': '0.00'}
+2026-06-01 16:13:04 | INFO     | trading_bot.client | Placing LIMIT BUY order for 0.01 BTCUSDT...
+2026-06-01 16:13:04 | DEBUG    | trading_bot.client | Sending POST request to /fapi/v1/order
+2026-06-01 16:13:05 | INFO     | trading_bot.orders | ✅ LIMIT Order Success: {'orderId': 13687529034, 'symbol': 'BTCUSDT', 'status': 'NEW', 'type': 'LIMIT', 'side': 'BUY', 'executedQty': '0.0000', 'avgPrice': '0.00'}
