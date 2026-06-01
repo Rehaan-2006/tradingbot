@@ -34,7 +34,7 @@ pip install -r requirements.txt
 ```bash 
 BINANCE_API_KEY=your_testnet_api_key_here
 BINANCE_API_SECRET=your_testnet_secret_key_here
-BINANCE_BASE_URL=[https://testnet.binancefuture.com](https://testnet.binancefuture.com)
+BINANCE_BASE_URL=https://testnet.binancefuture.com
 ```
 
 ## 💻 How to Run Examples
